@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+ <channel>
+  <title>Whisperer-non-86</title>
+  <link>https://genkilad.github.io/whisperer-non86-cast-ymdsqdwao2/</link>
+  <atom:link href="https://genkilad.github.io/whisperer-non86-cast-ymdsqdwao2/feed.xml" rel="self" type="application/rss+xml"/>
+  <description>Whisperer-non-86 private daily and weekly Trade Whisperer signal brief for every name outside the 86-name core watchlist: market regime, theme rotation, and reversal setups.</description>
+  <language>en-gb</language>
+  <itunes:author>Whisperer-non-86</itunes:author>
+  <itunes:summary>Whisperer-non-86 private daily and weekly Trade Whisperer signal brief for every name outside the 86-name core watchlist: market regime, theme rotation, and reversal setups.</itunes:summary>
+  <itunes:block>yes</itunes:block>
+  <itunes:explicit>false</itunes:explicit>
+  <itunes:image href="https://genkilad.github.io/whisperer-non86-cast-ymdsqdwao2/cover.jpg"/>
+  <image><url>https://genkilad.github.io/whisperer-non86-cast-ymdsqdwao2/cover.jpg</url><title>Whisperer-non-86</title><link>https://genkilad.github.io/whisperer-non86-cast-ymdsqdwao2/</link></image>
+  <itunes:category text="Business"><itunes:category text="Investing"/></itunes:category>
+  <item>
+   <title>Whisperer-non-86 — 2026-12-04 Close</title>
+   <description>Whisperer-non-86 daily and weekly Trade Whisperer signal brief for the 2026-12-04 session close, covering names outside the 86-name core watchlist.</description>
+   <enclosure url="https://genkilad.github.io/whisperer-non86-cast-ymdsqdwao2/episodes/whisperer-non86-2026-12-04.mp3" length="6924060" type="audio/mpeg"/>
+   <guid isPermaLink="false">whisperer-non86-2026-12-04</guid>
+   <pubDate>Sat, 05 Dec 2026 07:50:00 +0900</pubDate>
+   <itunes:duration>00:11:32</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+  </item>
+ </channel>
+</rss>
